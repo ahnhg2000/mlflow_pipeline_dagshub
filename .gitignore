@@ -1,0 +1,30 @@
+# Python 캐시 및 빌드 파일
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# 가상환경 및 환경변수
+.venv/
+venv/
+env/
+.env
+
+# IDE 및 OS 파일
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# MLflow 로컬 실행 산출물 (DagsHub 원격 트래킹 사용)
+mlruns/
+mlartifacts/
+mlflow.db
+
+# 데이터 및 테스트 산출물 (데이터는 DVC로 DagsHub에서 관리)
+dataset/*.csv
+*.csv

@@ -1,0 +1,5 @@
+outs:
+- md5: 2573f6afceb6c79d6b00d9a714aed898
+  size: 61193
+  hash: md5
+  path: train_titanic.csv

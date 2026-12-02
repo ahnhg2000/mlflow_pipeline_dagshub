@@ -1,0 +1,4 @@
+[core]
+    remote = origin
+['remote "origin"']
+    url = https://dagshub.com/ahnhg2000/mlflow_pipeline_dagshub.dvc
