@@ -419,10 +419,12 @@ for name, model in models.items():
             mlflow.log_metric(f"cv_fold_{fold_idx}_accuracy", float(score))
 
         # 학습된 전처리 + 모델 파이프라인 저장
+        # MLflow 3.x 기본값(skops)에서 numpy.dtype / XGBoost 타입 차단 오류를 피하기 위해 cloudpickle 사용
         model_artifact_name = f"pipeline_{name.lower().replace(' ', '_')}"
         mlflow.sklearn.log_model(
             sk_model=pipeline,
-            name=model_artifact_name
+            name=model_artifact_name,
+            serialization_format="cloudpickle"
         )
 
 
